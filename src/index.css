@@ -1,0 +1,59 @@
+@import url('https://fonts.googleapis.com/css2?family=Merriweather:ital,wght@0,300;0,400;0,700;1,400&family=Source+Sans+3:wght@300;400;600&display=swap');
+
+*,
+*::before,
+*::after {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+:root {
+  --cream: #faf6f0;
+  --warm-white: #f5f0e8;
+  --paper: #ede4d3;
+  --tan: #d4c5a9;
+  --brown-light: #b8a88a;
+  --brown: #8b7355;
+  --brown-dark: #5c4a32;
+  --espresso: #3d2e1f;
+  --ink: #2a1f14;
+  --rust: #a0522d;
+  --sage: #7a8b6f;
+  --sage-dark: #5e6e54;
+  --red-muted: #b5554b;
+  --shadow-soft: rgba(61, 46, 31, 0.08);
+  --shadow-medium: rgba(61, 46, 31, 0.15);
+}
+
+html {
+  font-size: 16px;
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: 'Source Sans 3', 'Segoe UI', sans-serif;
+  background-color: var(--cream);
+  color: var(--ink);
+  line-height: 1.6;
+  min-height: 100vh;
+  -webkit-font-smoothing: antialiased;
+}
+
+#root {
+  min-height: 100vh;
+}
+
+button {
+  cursor: pointer;
+  font-family: inherit;
+}
+
+input {
+  font-family: inherit;
+}
+
+::selection {
+  background-color: var(--tan);
+  color: var(--espresso);
+}
